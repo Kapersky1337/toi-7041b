@@ -6,6 +6,10 @@ A hot Saturn circles a pulsating red giant every 9.7 days. Each transit lasts al
 
 I fitted a new timetable using eight TESS observing sectors from 2018 through 2025. Then I tested it against seven transit windows from April through August 2026. On the standard two-minute light curves, **median absolute error was 33 minutes**, against 72 minutes for a recent NASA pipeline fit, 4 hours 21 minutes for the TESS project’s ExoFOP entry, and 17 hours 22 minutes for the discovery paper.
 
+## Independent timing check
+
+[Four observations with ESA’s Gaia](gaia/README.md) overlap the August 2018 event. The complete sample does not select a clock. The original fit and forecasts remain unchanged. The scripts and derived results are included. Raw Gaia data stay with ESA.
+
 ## What the telescope saw
 
 I aligned all seven 2026 windows using the pre-2026 period and searched freely for a common transit center. At cycle 107 the best fit fell **16 hours 54 minutes after** the discovery paper’s extrapolation. A telescope booked for exactly the estimated duration and centered on that old prediction would have stopped about an hour before the fitted transit began. Real observing plans include uncertainty margins.

@@ -1,0 +1,63 @@
+{
+  "target_tic": 201175570,
+  "mast_rows": 41,
+  "mast_sectors": [
+    1,
+    2,
+    28,
+    29,
+    68,
+    69,
+    95,
+    96,
+    103,
+    104,
+    106
+  ],
+  "tesscut_sectors": [
+    1,
+    2,
+    28,
+    29,
+    68,
+    69,
+    95,
+    96,
+    103,
+    104,
+    105,
+    106
+  ],
+  "tess_point_1_to_134": [
+    1,
+    2,
+    28,
+    29,
+    68,
+    69,
+    95,
+    96,
+    103,
+    104,
+    106
+  ],
+  "sector_105": {
+    "url": "https://mast.stsci.edu/tesscut/api/v0.1/astrocut?ra=357.8021716&dec=-50.8698618&x=9&y=9&units=px&sector=105",
+    "cadences": 11652,
+    "columns": [
+      27,
+      35
+    ],
+    "rows": [
+      546,
+      554
+    ],
+    "projected_column": 31.9834,
+    "projected_row": 550.595,
+    "science_columns": [
+      45,
+      2092
+    ],
+    "science_pixels_in_cutout": 0
+  }
+}

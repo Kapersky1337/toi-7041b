@@ -1,0 +1,285 @@
+{
+  "target": "TOI-7041 b",
+  "source": "ESA/Gaia/DPAC DR4",
+  "source_id": "6522218077352242816",
+  "url": "https://gea.esac.esa.int/data-server/data?RETRIEVAL_TYPE=EPOCH_PHOTOMETRY&ID=6522218077352242816&RELEASE=Gaia+DR4&LINKING_PARAMETER=SOURCE_ID&FORMAT=CSV&DATA_STRUCTURE=DATAMODEL_STANDARD",
+  "sha256": "e4fc27cc17709bb40972f834800e8aab2d340b3eac845d5a728822e1b1f5fe06",
+  "original_retrieval_date_utc": "2026-12-21",
+  "range_bjd_tdb": [
+    2456909.169389,
+    2458839.600782
+  ],
+  "fixed_duration_hours": 15.794,
+  "accepted": {
+    "refit_22_windows": {
+      "visits": 135,
+      "inside": 11,
+      "cycles_inside": [
+        -334,
+        -298,
+        -282,
+        -188
+      ],
+      "mean_drop_ppm": 738.7,
+      "median_drop_ppm": 6.0,
+      "omit_one_cycle_range_ppm": [
+        189.3,
+        1519.2
+      ],
+      "phase_fraction_covered": 1.0,
+      "phase_fraction_drop_at_least_nominal": 0.180551
+    },
+    "discovery": {
+      "visits": 135,
+      "inside": 11,
+      "cycles_inside": [
+        -316,
+        -276,
+        -227,
+        -215,
+        -182,
+        -171,
+        -152,
+        -147
+      ],
+      "mean_drop_ppm": 781.4,
+      "median_drop_ppm": 336.2,
+      "omit_one_cycle_range_ppm": [
+        430.0,
+        1028.1
+      ],
+      "phase_fraction_covered": 1.0,
+      "phase_fraction_drop_at_least_nominal": 0.150512
+    },
+    "exofop": {
+      "visits": 135,
+      "inside": 7,
+      "cycles_inside": [
+        -298,
+        -194,
+        -188
+      ],
+      "mean_drop_ppm": 698.0,
+      "median_drop_ppm": 6.0,
+      "omit_one_cycle_range_ppm": [
+        582.1,
+        1438.5
+      ],
+      "phase_fraction_covered": 1.0,
+      "phase_fraction_drop_at_least_nominal": 0.162904
+    },
+    "spoc96": {
+      "visits": 135,
+      "inside": 12,
+      "cycles_inside": [
+        -334,
+        -298,
+        -282,
+        -188
+      ],
+      "mean_drop_ppm": 572.4,
+      "median_drop_ppm": -90.2,
+      "omit_one_cycle_range_ppm": [
+        51.5,
+        1527.0
+      ],
+      "phase_fraction_covered": 1.0,
+      "phase_fraction_drop_at_least_nominal": 0.269341
+    }
+  },
+  "all_valid": {
+    "refit_22_windows": {
+      "visits": 187,
+      "inside": 15,
+      "cycles_inside": [
+        -334,
+        -298,
+        -282,
+        -188,
+        -161
+      ],
+      "mean_drop_ppm": 583.2,
+      "median_drop_ppm": -21.4,
+      "omit_one_cycle_range_ppm": [
+        51.2,
+        1275.9
+      ],
+      "phase_fraction_covered": 1.0,
+      "phase_fraction_drop_at_least_nominal": 0.348619
+    },
+    "discovery": {
+      "visits": 187,
+      "inside": 14,
+      "cycles_inside": [
+        -316,
+        -276,
+        -227,
+        -215,
+        -182,
+        -171,
+        -152,
+        -147
+      ],
+      "mean_drop_ppm": 1585.4,
+      "median_drop_ppm": 376.5,
+      "omit_one_cycle_range_ppm": [
+        1164.4,
+        1902.0
+      ],
+      "phase_fraction_covered": 1.0,
+      "phase_fraction_drop_at_least_nominal": 0.128653
+    },
+    "exofop": {
+      "visits": 187,
+      "inside": 10,
+      "cycles_inside": [
+        -298,
+        -258,
+        -194,
+        -188,
+        -161
+      ],
+      "mean_drop_ppm": 1951.2,
+      "median_drop_ppm": 796.3,
+      "omit_one_cycle_range_ppm": [
+        1436.8,
+        3109.0
+      ],
+      "phase_fraction_covered": 1.0,
+      "phase_fraction_drop_at_least_nominal": 0.109426
+    },
+    "spoc96": {
+      "visits": 187,
+      "inside": 16,
+      "cycles_inside": [
+        -334,
+        -298,
+        -282,
+        -188,
+        -161
+      ],
+      "mean_drop_ppm": 503.3,
+      "median_drop_ppm": -81.9,
+      "omit_one_cycle_range_ppm": [
+        -38.6,
+        1048.3
+      ],
+      "phase_fraction_covered": 1.0,
+      "phase_fraction_drop_at_least_nominal": 0.404327
+    }
+  },
+  "accepted_before_first_tess_sector": {
+    "visits": 104,
+    "inside": 8,
+    "cycles_inside": [
+      -334,
+      -298,
+      -282
+    ],
+    "mean_drop_ppm": 282.8,
+    "median_drop_ppm": -166.7,
+    "omit_one_cycle_range_ppm": [
+      -730.9,
+      1284.7
+    ],
+    "phase_fraction_covered": 1.0,
+    "phase_fraction_drop_at_least_nominal": 0.377155
+  },
+  "group_within_one_minute": {
+    "visits": 133,
+    "inside": 10,
+    "cycles_inside": [
+      -334,
+      -298,
+      -282,
+      -188
+    ],
+    "mean_drop_ppm": 1101.6,
+    "median_drop_ppm": 534.3,
+    "omit_one_cycle_range_ppm": [
+      634.9,
+      1505.5
+    ],
+    "phase_fraction_covered": 1.0,
+    "phase_fraction_drop_at_least_nominal": 0.081059
+  },
+  "same_event": {
+    "cycle": -188,
+    "tess_sector": 1,
+    "clocks": {
+      "refit_22_windows": {
+        "hours_from_predicted_center": [
+          -0.049,
+          4.179,
+          5.955,
+          10.183
+        ],
+        "inside": [
+          true,
+          true,
+          true,
+          false
+        ]
+      },
+      "discovery": {
+        "hours_from_predicted_center": [
+          -32.062,
+          -27.834,
+          -26.058,
+          -21.83
+        ],
+        "inside": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "exofop": {
+        "hours_from_predicted_center": [
+          6.863,
+          11.091,
+          12.867,
+          17.095
+        ],
+        "inside": [
+          true,
+          false,
+          false,
+          false
+        ]
+      },
+      "spoc96": {
+        "hours_from_predicted_center": [
+          -3.779,
+          0.449,
+          2.225,
+          6.453
+        ],
+        "inside": [
+          true,
+          true,
+          true,
+          true
+        ]
+      }
+    },
+    "max_difference_minutes": 13.34,
+    "gaia_G_ppm_relative_to_good_median": [
+      -1066,
+      -2025,
+      -1894,
+      650
+    ],
+    "tess_QLP_ppm_relative_to_sector_median": [
+      -446,
+      -459,
+      -374,
+      -178
+    ],
+    "last_minus_first_three_ppm": {
+      "gaia": 2311.4,
+      "tess": 248.4
+    }
+  }
+}
