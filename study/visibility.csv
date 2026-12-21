@@ -1,0 +1,5 @@
+cycle,edge,site,start_utc,end_utc,min_altitude_deg,max_sun_deg,min_moon_distance_deg
+152,ingress,Siding Spring,2027-08-16T12:15,2027-08-16T17:15,41.8,-43.8,47.7
+152,egress,Cerro Tololo,2027-08-17T04:03,2027-08-17T09:03,52.2,-29.1,46.7
+154,ingress,Sutherland,2027-09-04T21:45,2027-09-05T02:45,50.6,-27.0,102.2
+154,egress,Siding Spring,2027-09-05T13:33,2027-09-05T18:33,46.2,-22.5,96.3

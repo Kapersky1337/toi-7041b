@@ -1,0 +1,8 @@
+check,events,stacked_lag_min,depth_ppm,median_discovery_min,median_exofop_min,median_spoc96_min,median_training_min
+Primary,7,1014,635.7,1042.0,261.09,71.92,32.51
+Linear baseline,7,1014,624.4,1042.0,261.09,71.92,32.51
+2.5-day half-window,7,1014,643.0,1042.0,261.09,71.92,32.51
+Weak limb darkening,7,1012,600.3,1042.0,261.09,71.92,32.51
+Strong limb darkening,7,1016,665.2,1048.0,261.09,55.08,32.51
+Uncorrected 120 s SAP,7,972,614.3,1056.0,288.24,74.08,63.51
+20 s PDCSAP,7,1004,644.6,1070.0,397.09,162.92,168.51

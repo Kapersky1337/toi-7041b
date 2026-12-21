@@ -1,0 +1,20 @@
+[
+  {
+    "sector": 103,
+    "filename": "tess2026111101500-s0103-0000000201175570-0305-a_fast-lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0103/0000/0002/0117/5570/tess2026111101500-s0103-0000000201175570-0305-a_fast-lc.fits",
+    "sha256": "ffc92babe4002ca3ff0b73cc288ace0d0bca6344a9d6ff3ae787a5483ada77bf"
+  },
+  {
+    "sector": 104,
+    "filename": "tess2026137223500-s0104-0000000201175570-0306-a_fast-lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0104/0000/0002/0117/5570/tess2026137223500-s0104-0000000201175570-0306-a_fast-lc.fits",
+    "sha256": "a3a1a3cc0700b464e6ee022e2bbac16a15498195bded7d753e1329b1d74af41a"
+  },
+  {
+    "sector": 106,
+    "filename": "tess2026192185000-s0106-0000000201175570-0308-a_fast-lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0106/0000/0002/0117/5570/tess2026192185000-s0106-0000000201175570-0308-a_fast-lc.fits",
+    "sha256": "a98356849a4020bd38ca6886341a33640e03b576e6910715b381169fa27ffec1"
+  }
+]
